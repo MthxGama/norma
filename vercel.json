@@ -4,7 +4,7 @@
   "crons": [
     {
       "path": "/api/cron/briefing-reminder",
-      "schedule": "0 */6 * * *"
+      "schedule": "0 12 * * *"
     },
     {
       "path": "/api/cron/tacit-approval",
