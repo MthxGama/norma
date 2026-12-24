@@ -66,6 +66,7 @@ export const PORTFOLIO_CASES: readonly PortfolioCase[] = [
       "Manual Completo da Marca (PDF)",
     ],
     palette: ["#040F24", "#1E293B", "#1FBCCF", "#E2E8F0"],
+    coverImage: "/portfolio/kora-arquitetura/eleva 1.png",
     materials: [
       {
         id: "kora-logo",
@@ -73,6 +74,7 @@ export const PORTFOLIO_CASES: readonly PortfolioCase[] = [
         category: "Logotipo & Grid",
         description:
           "Versão principal horizontal, variação compacta, área de proteção e aplicação em fundos claros e escuros.",
+        image: "/portfolio/kora-arquitetura/eleva 2.png",
         specs: [".AI", ".SVG", ".EPS", "Grid 8px"],
         aspect: "wide",
       },
@@ -82,6 +84,7 @@ export const PORTFOLIO_CASES: readonly PortfolioCase[] = [
         category: "Paleta & Tipografia",
         description:
           "Combinação de sans geométrica para títulos institucionais com monoespaçada para pranchas técnicas e métricas de obra.",
+        image: "/portfolio/kora-arquitetura/eleva 3.png",
         specs: ["HEX", "RGB", "CMYK", "Pantone"],
         aspect: "square",
       },
@@ -91,6 +94,7 @@ export const PORTFOLIO_CASES: readonly PortfolioCase[] = [
         category: "Papelaria & Pitch Deck",
         description:
           "Cartão de visita em papel algodão, pasta de projeto, assinatura de e-mail e 12 slides mestres para apresentação a diretorias.",
+        image: "/portfolio/kora-arquitetura/eleva 4.png",
         specs: ["PDF/X-1a", "Figma", "Google Slides"],
         aspect: "square",
       },
@@ -100,6 +104,7 @@ export const PORTFOLIO_CASES: readonly PortfolioCase[] = [
         category: "Aplicações & Mockups",
         description:
           "Desdobramento da identidade em tapumes corporativos, crachás técnicos, placas de sinalização e capa de caderno de especificações.",
+        image: "/portfolio/kora-arquitetura/eleva 5.png",
         specs: ["8 Mockups", "Vetores Fechados"],
         aspect: "wide",
       },

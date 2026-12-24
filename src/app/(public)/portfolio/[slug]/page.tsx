@@ -84,6 +84,7 @@ export default async function PortfolioCasePage({
             palette={project.palette}
             badge={`CASE ${project.index}`}
             aspectClass="aspect-[21/9]"
+            sizes="(max-width: 1200px) 100vw, 1180px"
           />
         </div>
 
@@ -166,6 +167,11 @@ export default async function PortfolioCasePage({
                   badge={mat.category}
                   aspectClass={
                     mat.aspect === "wide" ? "aspect-[21/9]" : "aspect-[16/10]"
+                  }
+                  sizes={
+                    mat.aspect === "wide"
+                      ? "(max-width: 1200px) 100vw, 1180px"
+                      : "(max-width: 768px) 100vw, 590px"
                   }
                 />
                 <div className="flex flex-col justify-between gap-4 p-6 sm:flex-row sm:items-center">

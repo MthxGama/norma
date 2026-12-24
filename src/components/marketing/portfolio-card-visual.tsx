@@ -7,6 +7,7 @@ interface PortfolioVisualProps {
   palette: readonly string[];
   badge?: string;
   aspectClass?: string;
+  sizes?: string;
 }
 
 /**
@@ -20,6 +21,7 @@ export function PortfolioVisualFrame({
   palette,
   badge,
   aspectClass = "aspect-[16/10]",
+  sizes = "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw",
 }: PortfolioVisualProps) {
   const primary = palette[0] ?? "#040F24";
   const secondary = palette[1] ?? "#1FBCCF";
@@ -34,7 +36,7 @@ export function PortfolioVisualFrame({
           src={image}
           alt={title}
           fill
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          sizes={sizes}
           className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
         />
       </div>
